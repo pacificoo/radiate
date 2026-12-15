@@ -194,12 +194,3 @@ O diagrama cobre a **versão 1 (MVP)**: histórias Must, Should e Could. As hist
 **Interface** (protótipo da atividade G): tela com lista de simulações à esquerda e gráfico à direita; painel de controles com tipo, escala e intervalo; botões "Comparar" e "Exportar".
  
 **Pontos em aberto:** definir com o pesquisador quais tipos de gráfico são essenciais na versão 1 (mapa 2D e perfil 1D) e se a escala logarítmica deve ser o padrão para dose.
- 
----
- 
-## 6. Rastreabilidade
- 
-- Planejamento: UC04 corresponde às atividades K (upload) e L (parser); UC07 corresponde à atividade N (visualização). Os testes de integração (S) e a validação com o usuário (T) usam os fluxos principais e alternativos destes casos de uso como cenários de teste.
-- Histórias do usuário: `historias_do_usuario_radiate.xlsx`.
-- Desejos e prioridades: [`desejos-moscow.md`](desejos-moscow.md).
- 
