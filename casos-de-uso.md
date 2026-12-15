@@ -4,7 +4,7 @@ Projeto da disciplina de Engenharia de Software (UFRJ). Autores: André e Gabrie
  
 ## 1. Diagrama de casos de uso
  
-![Diagrama de casos de uso](diagrama_casos_de_uso.png)
+![Diagrama de casos de uso](diagrama-casos-de-uso.png)
  
 O diagrama cobre a **versão 1 (MVP)**: histórias Must, Should e Could. As histórias Won't (relatório em PDF, limites regulatórios no gráfico, SSO do CERN, link compartilhável e API pública) ficam fora.
  
